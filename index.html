@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kate Margarette B. Maglalang's web development portfolio.">
+  <title>Kate Maglalang | Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navigation -->
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#home">Kate Maglalang</a>
+      <button id="theme" type="button" aria-label="Light mode" aria-pressed="false" hidden>☀</button>
+      <button id="menu" type="button" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false" hidden>☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- Home and social links -->
+    <section id="home" class="hero" aria-labelledby="name">
+      <!-- Replace the src with images/profile.jpg and update the alt text. -->
+      <img class="avatar" src="https://placehold.co/240x240/202820/a8d5a2?text=KM" alt="Profile placeholder with the initials KM" width="112" height="112">
+      <p class="label"><span id="greeting">Hello</span> · Manila, Philippines</p>
+      <h1 id="name">Kate Margarette B. Maglalang</h1>
+      <p class="tagline">Aspiring Web Developer</p>
+      <p><strong>Welcome to My Portfolio Website!</strong><br>
+        I'm a third-year BS Information Technology student at Polytechnic University of the Philippines. I enjoy turning what I learn in class into websites people can use.</p>
+      <ul class="socials">
+        <li><a href="https://www.linkedin.com/in/maglalang-kate-margarette-b-973050339/">LinkedIn ↗</a></li>
+        <li><a href="https://www.facebook.com/margakeyk">Facebook ↗</a></li>
+        <li><a href="mailto:ktmrgrtt.m@gmail.com">Email ↗</a></li>
+      </ul>
+      <ul class="stats">
+        <li><strong>3</strong> project samples</li>
+        <li><strong>7</strong> skills</li>
+        <li><strong>3rd</strong> year BSIT</li>
+      </ul>
+    </section>
+
+    <!-- About: paragraphs and both types of list -->
+    <section id="about">
+      <div class="section-head"><h2>01 — about</h2><a href="#skills">view skills →</a></div>
+      <h3>Personal background</h3>
+      <p>I'm Kate, an IT student based in Manila. I like figuring out how websites work and making small improvements until a page feels easier to use. My class projects give me a place to practice and try out new ideas.</p>
+      <h3>Education</h3>
+      <p>Polytechnic University of the Philippines<br>Bachelor of Science in Information Technology · Third year</p>
+      <h3>Hobbies and interests</h3>
+      <ul>
+        <li>Exploring web design and layouts</li>
+        <li>Practicing with small coding projects</li>
+        <li>Listening to music and discovering new playlists</li>
+      </ul>
+      <h3>Goals</h3>
+      <ol>
+        <li>Become a professional front-end or full-stack web developer.</li>
+        <li>Build websites that help local businesses and my community.</li>
+        <li>Keep learning new technologies and earn certifications.</li>
+      </ol>
+      <p>With hard work and curiosity, I'm working toward turning these goals into reality.</p>
+    </section>
+
+    <!-- Skills: chips, table and progress bars -->
+    <section id="skills">
+      <div class="section-head"><h2>02 — skills</h2><a href="#projects">view projects →</a></div>
+      <ul class="chips">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>MySQL</li><li>C</li><li>COBOL</li>
+      </ul>
+      <table>
+        <caption>My current comfort level with each skill</caption>
+        <thead>
+          <tr><th scope="col">Skill</th><th scope="col">Category</th><th scope="col">Level</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">HTML</th><td>Front end</td><td>Comfortable <progress value="75" max="100" aria-label="HTML comfort">75%</progress></td></tr>
+          <tr><th scope="row">CSS</th><td>Front end</td><td>Comfortable <progress value="70" max="100" aria-label="CSS comfort">70%</progress></td></tr>
+          <tr><th scope="row">JavaScript</th><td>Front end</td><td>Practicing <progress value="55" max="100" aria-label="JavaScript comfort">55%</progress></td></tr>
+          <tr><th scope="row">Python</th><td>Programming</td><td>Practicing <progress value="50" max="100" aria-label="Python comfort">50%</progress></td></tr>
+          <tr><th scope="row">MySQL</th><td>Database</td><td>Practicing <progress value="55" max="100" aria-label="MySQL comfort">55%</progress></td></tr>
+          <tr><th scope="row">C</th><td>Programming</td><td>Practicing <progress value="45" max="100" aria-label="C comfort">45%</progress></td></tr>
+          <tr><th scope="row">COBOL</th><td>Programming</td><td>Learning <progress value="35" max="100" aria-label="COBOL comfort">35%</progress></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Gallery: replace each src and href with your own screenshot and project URL. -->
+    <section id="projects">
+      <div class="section-head"><h2>03 — projects</h2></div>
+      <div class="gallery">
+        <figure class="card">
+          <!-- Example replacement: images/project-1.jpg -->
+          <img src="https://placehold.co/640x400/202820/a8d5a2?text=Campus+Guide" alt="Campus Guide project placeholder" width="640" height="400" loading="lazy">
+          <figcaption>
+            <h3>Campus Guide</h3>
+            <p>A sample site for finding campus services and student resources.</p>
+            <a href="https://placehold.co/640x400/202820/a8d5a2?text=Campus+Guide">View Campus Guide preview ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <!-- Example replacement: images/project-2.jpg -->
+          <img src="https://placehold.co/640x400/202820/a8d5a2?text=Study+Planner" alt="Study Planner project placeholder" width="640" height="400" loading="lazy">
+          <figcaption>
+            <h3>Study Planner</h3>
+            <p>A sample planner for organizing assignments and due dates.</p>
+            <a href="https://placehold.co/640x400/202820/a8d5a2?text=Study+Planner">View Study Planner preview ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card">
+          <!-- Example replacement: images/project-3.jpg -->
+          <img src="https://placehold.co/640x400/202820/a8d5a2?text=Local+Shop" alt="Local Shop project placeholder" width="640" height="400" loading="lazy">
+          <figcaption>
+            <h3>Local Shop</h3>
+            <p>A sample storefront with product highlights and shop information.</p>
+            <a href="https://placehold.co/640x400/202820/a8d5a2?text=Local+Shop">View Local Shop preview ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact: copyable email and classroom demo form -->
+    <section id="contact">
+      <div class="section-head"><h2>04 — contact</h2><a href="mailto:ktmrgrtt.m@gmail.com">email me ↗</a></div>
+      <h3 class="contact-title">say hello</h3>
+      <p>Have a question about my work or an idea for a project? I'd love to hear from you.</p>
+      <div class="email-row">
+        <a id="email-link" href="mailto:ktmrgrtt.m@gmail.com">ktmrgrtt.m@gmail.com</a>
+        <button id="copy" type="button" hidden>Copy</button>
+        <span id="copy-status" class="label" role="status"></span>
+      </div>
+      <p id="form-note" class="muted">This demo form checks your entries. Use the email link to send me a message.</p>
+      <noscript><p>Enable JavaScript to try the demo form.</p></noscript>
+      <form id="contact-form" aria-describedby="form-note">
+        <fieldset id="form-fields" disabled>
+          <label for="visitor-name">Name</label>
+          <input id="visitor-name" name="name" autocomplete="name" required>
+          <label for="visitor-email">Email Address</label>
+          <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="submit" type="submit">Submit</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© 2026 Kate Margarette B. Maglalang</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
